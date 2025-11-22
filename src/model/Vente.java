@@ -1,11 +1,11 @@
 package data;
 
-public class ventes {
+public class Vente {
     private String produit;
     private int quantite;
     private double prixUnitaire;
 
-   public ventes(String produit, int quantite, double prixUnitaire) {
+   public Vente(String produit, int quantite, double prixUnitaire) {
        this.produit = produit;
         this.quantite = quantite;
         this.prixUnitaire = prixUnitaire;
